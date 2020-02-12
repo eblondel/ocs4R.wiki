@@ -1,4 +1,4 @@
-# R Interface to Open Collaboration Services (OCS) REST API
+# ocs4R: R Interface to Open Collaboration Services (OCS) REST API
 
 ``ocs4R`` intends to provide an interface in R to the [Open Collaboration Services (OCS)](http://www.open-collaboration-services.org/ocs/) REST APIs.
 
