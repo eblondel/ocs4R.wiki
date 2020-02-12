@@ -48,7 +48,7 @@ Package distributed under MIT license.
 
 If you use ``ocs4R``, i would be very grateful if you can add a citation in your published work. By citing ``ocs4R``, beyond acknowledging the work, you contribute to make it more visible and contribute to its growing and sustainability.
 
-You can get the preferred citation by using the ``ocs4R`` Document Object Identifier (DOI): [![DOI][![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3663615.svg)](https://doi.org/10.5281/zenodo.3663615)
+You can get the preferred citation by using the ``ocs4R`` Document Object Identifier (DOI): [![DOI][![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3663614.svg)](https://doi.org/10.5281/zenodo.3663614)
 
 
 <a name="user_guide"/>
